@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>自己紹介 - 中澤正幸</title>
+</head>
+<body>
+    <!--メインタイトル-->
+  <h1>自己紹介</h1>
+  
+  <!--プロフィール-->
+  <h2>プロフィール</h2>
+  <p>名前: 中澤正幸</p>
+  <P>年齢: 42歳</P>
+  <P>出身地: 東京都</P>
+  <P>趣味:プログラミング、子供の時間、ゲーム</P>
+
+<!--好きなもの-->
+<h2>好きな食べもの</h2>
+<ul>
+    <li>焼肉</li>
+    <li>パスタ</li>
+    <li>カレー</li>    
+</ul>
+
+<!--今年の目標-->
+<h2>今年の目標</h2>
+<ol>
+    <li>コードを書けるようになる</li>
+    <li>ターミナルを理解する</li>
+    <li>ポートフォリオを作成する</li>
+</ol>
+
+<!--リンク-->
+<h2>リンク</h2>
+<a href="htpps://github.com/nakazawa-masayuki" target="_blank">僕のGitHub</a>
+
+<!--好きな風景-->
+<h2>好きな風景</h2>
+<img src="landscape.jpg" alt="好きな風景" width="400">
+
+<!--お問合せフォーム-->
+<h2>お問合せ</h2>
+<from action="/submit" method="POST">
+    <div>
+        <label for="contact-name>"お名前:></label>
+        <input type="text" id="contact-name" name="name"required>
+    </div>
+    <div>
+        <label for="contact-category"><お問合せ種別/label>
+         <select id="contact-category" name="category">
+            <option value="">--選択して下さい"--</option>
+            <option value="general">一般的なお問合せ</option>
+            <option value="feedback">ご意見・ご要望</option>
+         </select> 
+    </div>
+    <div>
+        <lavel for="contact-message">お問合せないよう:</lavel>
+        <textarea id="contact-message" name="messag" row="5"required></textarea>
+    </div>
+    <div>
+        <button type="sumit">送信する</button>
+    </div>
+</from> 
+
+</body>
+</html>
